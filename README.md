@@ -6,19 +6,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Greedy
 |  |
 | ------- |
+| [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Sorting
 |  |
 | ------- |
+| [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 | [3745-maximize-expression-of-three-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Enumeration
 |  |
 | ------- |
 | [3745-maximize-expression-of-three-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 <!---LeetCode Topics End-->
