@@ -28,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
+## Database
+|  |
+| ------- |
+| [0178-rank-scores](https://github.com/RhythmJain-12/Leetcode/tree/master/0178-rank-scores) |
 <!---LeetCode Topics End-->
