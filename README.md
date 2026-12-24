@@ -35,4 +35,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0197-rising-temperature](https://github.com/RhythmJain-12/Leetcode/tree/master/0197-rising-temperature) |
 | [1729-find-followers-count](https://github.com/RhythmJain-12/Leetcode/tree/master/1729-find-followers-count) |
 | [3220-odd-and-even-transactions](https://github.com/RhythmJain-12/Leetcode/tree/master/3220-odd-and-even-transactions) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RhythmJain-12/Leetcode/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RhythmJain-12/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
