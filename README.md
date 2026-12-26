@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/RhythmJain-12/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
@@ -48,9 +49,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/RhythmJain-12/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [3842-toggle-light-bulbs](https://github.com/RhythmJain-12/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/RhythmJain-12/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/RhythmJain-12/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
