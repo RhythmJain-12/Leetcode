@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/RhythmJain-12/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 | [3745-maximize-expression-of-three-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/RhythmJain-12/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -43,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/RhythmJain-12/Leetcode/tree/master/0319-bulb-switcher) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/RhythmJain-12/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/RhythmJain-12/Leetcode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
