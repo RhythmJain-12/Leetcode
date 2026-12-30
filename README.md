@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/RhythmJain-12/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RhythmJain-12/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 | [3842-toggle-light-bulbs](https://github.com/RhythmJain-12/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/RhythmJain-12/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RhythmJain-12/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/RhythmJain-12/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
@@ -59,4 +61,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/RhythmJain-12/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RhythmJain-12/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RhythmJain-12/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
