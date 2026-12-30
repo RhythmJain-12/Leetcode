@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0178-rank-scores](https://github.com/RhythmJain-12/Leetcode/tree/master/0178-rank-scores) |
 | [0197-rising-temperature](https://github.com/RhythmJain-12/Leetcode/tree/master/0197-rising-temperature) |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/RhythmJain-12/Leetcode/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1193-monthly-transactions-i](https://github.com/RhythmJain-12/Leetcode/tree/master/1193-monthly-transactions-i) |
 | [1729-find-followers-count](https://github.com/RhythmJain-12/Leetcode/tree/master/1729-find-followers-count) |
 | [3220-odd-and-even-transactions](https://github.com/RhythmJain-12/Leetcode/tree/master/3220-odd-and-even-transactions) |
