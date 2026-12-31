@@ -71,4 +71,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RhythmJain-12/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Tree
+|  |
+| ------- |
+| [1302-deepest-leaves-sum](https://github.com/RhythmJain-12/Leetcode/tree/master/1302-deepest-leaves-sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [1302-deepest-leaves-sum](https://github.com/RhythmJain-12/Leetcode/tree/master/1302-deepest-leaves-sum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1302-deepest-leaves-sum](https://github.com/RhythmJain-12/Leetcode/tree/master/1302-deepest-leaves-sum) |
+## Binary Tree
+|  |
+| ------- |
+| [1302-deepest-leaves-sum](https://github.com/RhythmJain-12/Leetcode/tree/master/1302-deepest-leaves-sum) |
 <!---LeetCode Topics End-->
