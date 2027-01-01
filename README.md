@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/RhythmJain-12/Leetcode/tree/master/0078-subsets) |
 | [0560-subarray-sum-equals-k](https://github.com/RhythmJain-12/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RhythmJain-12/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -95,4 +96,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/RhythmJain-12/Leetcode/tree/master/0278-first-bad-version) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/RhythmJain-12/Leetcode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/RhythmJain-12/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
