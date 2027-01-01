@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/RhythmJain-12/Leetcode/tree/master/0078-subsets) |
 | [0560-subarray-sum-equals-k](https://github.com/RhythmJain-12/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/RhythmJain-12/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1402-reducing-dishes](https://github.com/RhythmJain-12/Leetcode/tree/master/1402-reducing-dishes) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RhythmJain-12/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/RhythmJain-12/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
@@ -104,4 +105,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/RhythmJain-12/Leetcode/tree/master/0078-subsets) |
+## Stack
+|  |
+| ------- |
+| [1381-design-a-stack-with-increment-operation](https://github.com/RhythmJain-12/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
+## Design
+|  |
+| ------- |
+| [1381-design-a-stack-with-increment-operation](https://github.com/RhythmJain-12/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
 <!---LeetCode Topics End-->
