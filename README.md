@@ -87,4 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1302-deepest-leaves-sum](https://github.com/RhythmJain-12/Leetcode/tree/master/1302-deepest-leaves-sum) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/RhythmJain-12/Leetcode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/RhythmJain-12/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
